@@ -5,20 +5,20 @@
 class NeubirdTerminal < Formula
   desc "AI-powered SRE platform"
   homepage "https://neubird.ai"
-  version "1.0.161"
+  version "1.0.162"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.161/neubird_1.0.161_darwin_amd64.tar.gz"
-      sha256 "2a59bc58799035a036a7f5d4adcd23ed809ac61b99ba07688ed506b03017abcb"
+      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.162/neubird_1.0.162_darwin_amd64.tar.gz"
+      sha256 "8a061f94627244c798c5fc35104b051addf510781da6a490fbade65e8172b52c"
 
       define_method(:install) do
         bin.install "neubird"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.161/neubird_1.0.161_darwin_arm64.tar.gz"
-      sha256 "be91682d8ed9c40494517ca6cc1bcb320348c5873bea250b6d45222ee167ce2a"
+      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.162/neubird_1.0.162_darwin_arm64.tar.gz"
+      sha256 "d24b5d97e9baf97563fec3a7a04b361f88da6e97bf146169dcb6a9a26bb50780"
 
       define_method(:install) do
         bin.install "neubird"
@@ -28,15 +28,15 @@ class NeubirdTerminal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.161/neubird_1.0.161_linux_amd64.tar.gz"
-      sha256 "dc238d596011785e83fdbdff35e2f660fb0f3d8e7a58c8914bc568c3b51992cf"
+      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.162/neubird_1.0.162_linux_amd64.tar.gz"
+      sha256 "9694ac14dea6ebcf000d303a171d35709c42505bfe647185fe574c0a59e82db8"
       define_method(:install) do
         bin.install "neubird"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.161/neubird_1.0.161_linux_arm64.tar.gz"
-      sha256 "9ede42b9fd5d29ad06ce556a44140d3a6410914a5c940ad7cf14b46703ece3bb"
+      url "https://github.com/neubirdai/neubird-terminal/releases/download/v1.0.162/neubird_1.0.162_linux_arm64.tar.gz"
+      sha256 "8ce9853c112db4c47489fbb67c3fe9bb7f85131b2c9692524f320ea39b8e4cac"
       define_method(:install) do
         bin.install "neubird"
       end
