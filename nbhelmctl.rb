@@ -5,21 +5,21 @@
 class Nbhelmctl < Formula
   desc "Prepare, check, install and upgrade NeuBird's Helm chart in your cluster"
   homepage "https://neubird.ai"
-  version "0.2.20"
+  version "0.2.21"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.20/nbhelmctl_0.2.20_darwin_amd64.tar.gz"
-      sha256 "a7c6ca13761aff03e8f31fdb4ee4b4b92a976e6ef18f3e716c553ba07862fa04"
+      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.21/nbhelmctl_0.2.21_darwin_amd64.tar.gz"
+      sha256 "acf2c916be0007c28e221c32f2523a216a4f8ae53e55e8909dd62749179e7a4f"
 
       define_method(:install) do
         bin.install "nbhelmctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.20/nbhelmctl_0.2.20_darwin_arm64.tar.gz"
-      sha256 "f0289666f1610816aea394d092e4a397d148612719649b69b9e934d9615ec6d3"
+      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.21/nbhelmctl_0.2.21_darwin_arm64.tar.gz"
+      sha256 "beabd547906b08076d7783ab485ad09809a77b8249947067f314067a331894c2"
 
       define_method(:install) do
         bin.install "nbhelmctl"
@@ -29,15 +29,15 @@ class Nbhelmctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.20/nbhelmctl_0.2.20_linux_amd64.tar.gz"
-      sha256 "ff8a7543206efcdfd16b4087b9766f7310124ad8d76da6b0f238adb99f1be153"
+      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.21/nbhelmctl_0.2.21_linux_amd64.tar.gz"
+      sha256 "efd7d54f02b5c287976e81ed7f7f4282b0c0bb0e475a1181779a3140c842ada7"
       define_method(:install) do
         bin.install "nbhelmctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.20/nbhelmctl_0.2.20_linux_arm64.tar.gz"
-      sha256 "8770798e5efd2e7f6206b5fe33a025dbcd6db401bd8285501422ba502a830426"
+      url "https://github.com/neubirdai/nb-helm-cli/releases/download/v0.2.21/nbhelmctl_0.2.21_linux_arm64.tar.gz"
+      sha256 "849c7c7386731bc62e8a8e20d4b8034c2edbb7ea0c62e3c2e9968a74f07f6170"
       define_method(:install) do
         bin.install "nbhelmctl"
       end
